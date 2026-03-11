@@ -13,6 +13,7 @@ import org.ivoa.dm.proposal.prop.Investigator;
 import org.ivoa.dm.proposal.prop.InvestigatorKind;
 
 import java.util.ArrayList;
+import java.util.Date;
 import java.util.List;
 
 public class SubmittedProposalMailData {
@@ -27,7 +28,8 @@ public class SubmittedProposalMailData {
     
     public SubmittedProposalMailData(SubmittedProposal submittedProposal, ProposalCycle proposalCycle) {
         this.cycle = proposalCycle.getTitle();
-        this.submissionDeadline = proposalCycle.getSubmissionDeadline().toString();
+        Date submissionDeadline = proposalCycle.getSubmissionDeadline();
+        this.submissionDeadline = submissionDeadline == null ? "" : submissionDeadline.toString();
         this.title = submittedProposal.getTitle();
 
         List<Investigator> investigators = submittedProposal.getInvestigators();
