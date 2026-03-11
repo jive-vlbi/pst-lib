@@ -17,7 +17,7 @@ import static jakarta.persistence.GenerationType.IDENTITY;
 public class SubjectMap {
    @Id
    @GeneratedValue(strategy = IDENTITY)
-   long _id;
+   public long _id;
 
     @OneToOne
     @JoinColumn(name = "person_id")
