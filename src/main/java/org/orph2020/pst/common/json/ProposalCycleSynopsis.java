@@ -11,8 +11,9 @@ public class ProposalCycleSynopsis {
     public Date observationSessionStart;
     public Date observationSessionEnd;
     public Observatory observatory;
+    public Boolean isImmediate;
 
-    public ProposalCycleSynopsis(String title, String code, Date submissionDeadline, Date observationSessionStart, Date observationSessionEnd, Observatory observatory)
+    public ProposalCycleSynopsis(String title, String code, Date submissionDeadline, Date observationSessionStart, Date observationSessionEnd, Observatory observatory, Boolean isImmediate)
     {
         this.title = title;
         this.code = code;
@@ -20,6 +21,7 @@ public class ProposalCycleSynopsis {
         this.observationSessionStart = observationSessionStart;
         this.observationSessionEnd = observationSessionEnd;
         this.observatory = observatory;
+        this.isImmediate = isImmediate;
     }
 
     public ProposalCycleSynopsis() {}
