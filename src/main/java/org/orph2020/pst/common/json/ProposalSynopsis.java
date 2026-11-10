@@ -9,6 +9,9 @@ import org.ivoa.dm.proposal.prop.AbstractProposal;
 import org.ivoa.dm.proposal.prop.ObservingProposal;
 import org.ivoa.dm.proposal.prop.ProposalKind;
 
+import java.util.ArrayList;
+import java.util.List;
+
 
 public class ProposalSynopsis {
 
@@ -23,6 +26,9 @@ public class ProposalSynopsis {
 
     //kind (of observation - see enum)
     public ProposalKind kind;
+
+    //active submissions of this proposal to observing cycles (empty if not submitted)
+    public List<SubmissionInfo> submissions = new ArrayList<>();
 
 
 
