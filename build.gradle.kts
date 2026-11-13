@@ -4,7 +4,7 @@ plugins {
     `java-library`
 }
 group = "org.orph2020.pst"
-version = "1.0.0"
+version = "1.1.0"
 
 
 
